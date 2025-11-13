@@ -1,0 +1,13 @@
+Download dataset (TMDB 5000 movies) from https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata?select=tmdb_5000_movies.csv
+
+DATA CLEANING
+
+!-Cleaned all unwanted columns and renamed some columns for ease
+!-filled all null values
+!-Converted release_date column's format into datetime format
+!-Normalized title format using "-"
+!-Normalized genres removing spaces and separated by "_"
+!-eleminated all rows having same title, release-date and genres
+!-there are some null values not detectable in dataframe but automatically converted into NaN in .csv
+so saved dataframe into csv then reload and removed remaining null values and again save in cleaned_data.csv
+
